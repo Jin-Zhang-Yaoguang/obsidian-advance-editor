@@ -1,0 +1,4 @@
+interface:
+  display_name: "Verify feature"
+  short_description: "Verify code and UX against acceptance criteria"
+  default_prompt: "Use $verify-feature to independently verify this implementation against its PRD."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Implement feature"
+  short_description: "Implement one approved feature with tests"
+  default_prompt: "Use $implement-feature to implement the next approved task and verify it."

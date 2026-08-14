@@ -1,0 +1,4 @@
+interface:
+  display_name: "Define feature"
+  short_description: "Turn product intent into an approval-ready PRD"
+  default_prompt: "Use $define-feature to turn this feature idea into an approval-ready PRD."

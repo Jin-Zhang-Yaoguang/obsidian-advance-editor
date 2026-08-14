@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design feature"
+  short_description: "Create a traceable Obsidian technical design"
+  default_prompt: "Use $design-feature to design the approved feature before implementation."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Investigate bug"
+  short_description: "Reproduce, diagnose, fix, and verify a bug"
+  default_prompt: "Use $investigate-bug to reproduce and resolve this plugin bug safely."

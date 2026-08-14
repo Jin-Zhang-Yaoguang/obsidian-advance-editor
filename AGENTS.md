@@ -1,5 +1,45 @@
 # Obsidian community plugin
 
+## Product objective
+
+Build a local-first Obsidian editing layer that provides modern direct
+manipulation while preserving Markdown portability and vault ownership.
+
+## Product invariants
+
+- Markdown is the primary source of truth.
+- The plugin must work fully offline and must not transmit vault content.
+- Notes must remain readable when the plugin is disabled or uninstalled.
+- Markdown transformations must be reversible through Obsidian undo/redo.
+- Prefer public Obsidian and CodeMirror APIs over undocumented DOM internals.
+- Preserve unrelated text byte-for-byte whenever a targeted edit permits it.
+
+## Artifact-driven delivery
+
+- Read `docs/ai-development.md` before starting product, design,
+  implementation, review, or test work.
+- Do not implement a feature until its `prd.md` has `status: approved`.
+- Treat approved PRDs and architecture decisions as the source of intent.
+- Communicate between agents through committed artifacts and the concise
+  handoff capsule defined in `docs/ai-development.md`.
+- Do not pass raw reasoning, full command logs, or long exploration transcripts
+  between agents.
+- Only one agent may modify production code for a feature at a time.
+- Product, architecture, QA, and UX review agents stay read-only. The primary
+  agent persists their returned artifacts.
+- Run typecheck, unit tests, lint, and a production build before declaring an
+  implementation complete.
+
+## Human approval gates
+
+Require user approval before:
+
+- changing feature scope or approving a PRD;
+- changing a persistent note or metadata format;
+- adding network access, telemetry, or a large runtime dependency;
+- weakening Markdown portability or offline behavior;
+- publishing, pushing, merging, or creating a release.
+
 ## Project overview
 
 - Target: Obsidian Community Plugin (TypeScript → bundled JavaScript).
